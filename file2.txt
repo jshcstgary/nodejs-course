@@ -1,0 +1,19 @@
+C++
+C#
+Java
+HTML
+CSS
+JavaScript
+TypeScript
+Python
+Dart
+Go
+Angular
+React
+Next.js
+Nest.js
+Astro
+.NET Core
+Fiber
+Svelte
+Flutter
